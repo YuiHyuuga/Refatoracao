@@ -1,0 +1,14 @@
+# Compilados
+/bin/
+/target/
+*.class
+
+# Eclipse
+/.settings/
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
